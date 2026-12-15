@@ -540,7 +540,7 @@ getDescendant <- function (bgee, ids, conditionParam) {
   if (conditionParam == "anatEntities") {
     present <- unique(annotation$Anatomical.entity.ID)
   } else if (conditionParam == "cellTypes") {
-    if (gsub("_", ".", myBgeeObject$release) == "15.0") {
+    if (gsub("_", ".", bgee$release) == "15.0") {
       present <- unique(annotation$Cell.type.ID)
     } else {
       present <- unique(annotation$Celltype.ID)
