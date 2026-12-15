@@ -7,7 +7,8 @@ test_that("Annotation files", {
   expect_that( annotation_bgee_mouse, is_a("list") )
   expect_that( length(annotation_bgee_mouse), equals(2) )
   expect_true( unique(names(annotation_bgee_mouse) %in% c("experiment.annotation", "sample.annotation")))
-  bgee <- Bgee$new(species = "Mus_musculus", dataType = "affymetrix")
+  ## Bgee 16 has no Affymetrix data
+  bgee <- Bgee$new(species = "Mus_musculus", dataType = "affymetrix", release = "15.2")
   annotation_bgee_mouse <- getAnnotation(bgee)
   expect_that( annotation_bgee_mouse, is_a("list") )
   

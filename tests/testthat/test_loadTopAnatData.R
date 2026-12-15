@@ -11,7 +11,7 @@ test_that("Loading of topAnatData files is working", {
   expect_that( myTopAnatData$organ.relationships, is_a("list") )
   expect_that( myTopAnatData$organ.names, is_a("data.frame") )
   expect_that( myTopAnatData$bgee.object, is_a("Bgee") )
-  expect_equal( myTopAnatData$call.file.type, "observed" )
+  expect_equal( myTopAnatData$call.file.type, "propagated" )
   expect_message( message("Done.") )
 
 })

@@ -41,7 +41,7 @@ test_that("Creating the topAnat object is working", {
                        "ENSBTAG00000008394")
   myTopAnatObject <-  topAnat(myTopAnatData, geneList)
   
-  expect_is(myTopAnatObject, "topAnatData")
+  expect_is(myTopAnatObject, "topAnatPropagatedData")
   expect_message(message("Annotating nodes (Can be long)......"))
   expect_warning(warning("WARNING: Given the low number of genes provided, it is very unlikely that the test will have enough power."))
 })
